@@ -16,6 +16,7 @@ This repository showcases what I **personally build, test, troubleshoot, and doc
 - **Identity and access:** Linux users/groups, role-based access control, least privilege, and account lifecycle management.
 - **Cloud security:** AWS IAM permissions, security configuration, audit logging, and access review.
 - **Network and system security:** TCP/IP, DNS, HTTP, Linux administration, and basic defensive controls.
+- **Secure development & AI risk:** Secret management, dependency hygiene, and AI/LLM data-governance and prompt-injection awareness.
 - **Scripting and automation:** Python, Bash, log parsing, and repeatable security checks.
 - **Security communication:** Clear findings, evidence, remediation recommendations, and retesting notes.
 
@@ -24,6 +25,7 @@ This repository showcases what I **personally build, test, troubleshoot, and doc
 | Project | What it demonstrates | Status |
 |---|---|---|
 | [Linux Identity & Access Control Lab](./linux-iam-access-control-lab) | Users, groups, POSIX permissions, least privilege, allow/deny access testing, revocation, and offboarding — with documented terminal evidence | ✅ **Complete** |
+| [AI App Security Review — Supply Chain Assistant](./ai-supply-chain-assistant) | Secure-development hardening of an LLM app: removed a hardcoded API key (environment variables + `.gitignore`), documented third-party data-exposure and prompt-injection risks, and applied least-privilege thinking | ✅ **Complete** |
 | AWS Cloud Identity & Audit Lab | Least-privilege IAM, documented access tests, and CloudTrail review | Planned |
 | Ethical Hacking & Web Vulnerability Assessment | Authorized training-lab reconnaissance, validation, risk prioritization, and a pentest-style report | Planned |
 | Python Security Log Analyzer (mini-project) | Parsing fictional login events, summarizing failed attempts, and generating a simple report | Planned |
