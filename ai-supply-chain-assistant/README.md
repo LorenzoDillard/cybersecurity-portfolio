@@ -77,5 +77,4 @@ set on the key, and the app should run with no more access than required.
 ---
 
 ## Built by
-Lorenzo Dillard — Technical PM with a background in supply chain operations and
-data systems at PepsiCo, building and securing hands-on AI and IAM projects.
+Lorenzo Dillard — technical program manager with an enterprise access-management background, now building hands-on identity & access management, cloud security, and secure-development projects.
