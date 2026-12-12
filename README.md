@@ -1,6 +1,6 @@
-# cybersecurity-portfolio
-A professional cybersecurity portfolio showcasing hands-on projects in identity and access management, cloud security, vulnerability assessment, and security operations.
 # Cybersecurity Portfolio
+
+A professional cybersecurity portfolio showcasing hands-on projects in identity and access management, cloud security, vulnerability assessment, and security operations.
 
 ## About Me
 
@@ -21,14 +21,14 @@ This repository showcases what I **personally build, test, troubleshoot, and doc
 
 ## Projects
 
-| Project | What it will demonstrate | Status |
+| Project | What it demonstrates | Status |
 |---|---|---|
-| Linux Identity & Access Control Lab | Users, groups, permissions, allow/deny testing, and offboarding | Planned |
+| [Linux Identity & Access Control Lab](./linux-iam-access-control-lab) | Users, groups, POSIX permissions, least privilege, allow/deny access testing, revocation, and offboarding — with documented terminal evidence | ✅ **Complete** |
 | AWS Cloud Identity & Audit Lab | Least-privilege IAM, documented access tests, and CloudTrail review | Planned |
 | Ethical Hacking & Web Vulnerability Assessment | Authorized training-lab reconnaissance, validation, risk prioritization, and a pentest-style report | Planned |
 | Python Security Log Analyzer (mini-project) | Parsing fictional login events, summarizing failed attempts, and generating a simple report | Planned |
 
-Each completed project will contain a README with its **scope, tools, configuration or code, tests, evidence, findings, limitations, and lessons learned**. I will replace planned items with links when completed.
+Each completed project contains a README with its **scope, tools, configuration or code, tests, evidence, findings, limitations, and lessons learned**.
 
 ## Learning Resources
 
@@ -55,4 +55,4 @@ All offensive-security testing documented here is performed on **systems I own o
 
 ---
 
-*This portfolio is a work in progress. Completed projects and verified evidence will be added over time.*
+*This portfolio is a work in progress. Completed projects and verified evidence are added over time.*
